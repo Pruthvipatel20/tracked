@@ -1,0 +1,13 @@
+Theory:
+
+1. Tracked File:
+
+-A tracked file is a file that Git already knows about. These files are either:
+
+-Already committed in the repository, or
+ Added to the staging area using git add.
+
+
+2. Untracked File:
+
+-An untracked file is a new file that Git does not know about yet. Git shows these files in red when you run: git status
